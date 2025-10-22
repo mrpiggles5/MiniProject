@@ -1,8 +1,0 @@
-<resources>
-    <string name="app_name">MiniProject</string>
-    <string-array name="roles_array">
-        <item>player</item>
-        <item>admin</item>
-    </string-array>
-
-</resources>
